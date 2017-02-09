@@ -1,7 +1,12 @@
 Welcome to the TitlebarColorGradient wiki!
 
 ![图片](https://github.com/sfsheng0322/StickyHeaderListView/raw/master/screenshots/stickyheader2.gif)
+
+***
 根据上面的工程修改而来。down下来以后还需要修改一些配置。
+
+***
+
 1.在app目录下的build.gradle里面修改为：
 dependencies {
     compile fileTree(dir: 'libs', include: ['*.jar'])
@@ -14,6 +19,7 @@ dependencies {
     compile 'com.android.support:appcompat-v7:25.0.1'
     compile 'com.android.support:design:25.0.1'
 }
+
 2.在工程的根目录下的build.gradle里面修改为：
 buildscript {
     repositories {
